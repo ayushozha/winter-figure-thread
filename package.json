@@ -1,0 +1,17 @@
+{
+  "name": "winter-figure-thread",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Connect a question to the smallest useful pair of figure captions and paragraphs in a paper.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/figure-thread/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/figure-thread/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py figure-thread"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
